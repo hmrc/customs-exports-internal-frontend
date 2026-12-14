@@ -12,7 +12,7 @@ object Dependencies {
     "uk.gov.hmrc"           %% "play-conditional-form-mapping-play-30"  % "3.5.0",
     "uk.gov.hmrc.mongo"     %% "hmrc-mongo-play-30"                     % hmrcMongoVersion,
     "org.webjars.npm"       % "accessible-autocomplete"                 % "3.0.1",
-    "commons-codec"         % "commons-codec"                           % "1.22.1",
+    "commons-codec"         % "commons-codec"                           % "1.23.0",
     "org.playframework"     %% "play-json"                              % "3.0.6"
   )
 
