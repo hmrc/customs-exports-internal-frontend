@@ -3,7 +3,7 @@ import sbt.*
 object Dependencies {
 
   val bootstrapPlayVersion = "10.9.0"
-  val frontendPlayVersion = "13.16.0"
+  val frontendPlayVersion = "13.18.0"
   val hmrcMongoVersion = "2.15.0"
 
   val compile: Seq[ModuleID] = List(
