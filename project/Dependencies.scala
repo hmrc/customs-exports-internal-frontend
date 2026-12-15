@@ -2,7 +2,7 @@ import sbt.*
 
 object Dependencies {
 
-  val bootstrapPlayVersion = "10.9.0"
+  val bootstrapPlayVersion = "10.10.0"
   val frontendPlayVersion = "13.19.0"
   val hmrcMongoVersion = "2.15.0"
 
